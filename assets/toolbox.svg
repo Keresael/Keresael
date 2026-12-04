@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="260" viewBox="0 0 960 260" role="img" aria-labelledby="title desc">
+<title id="title">Toolbox — practice, familiarity and learning</title><desc id="desc">Working with Python, Linux, Git and hardware troubleshooting. Familiar with Java, C and HTML/CSS. Learning Go. These are personal tools, separate from the team project stacks.</desc>
+<rect width="960" height="260" fill="#171122"/>
+<path d="M40 195V70h45v40h45v40h45v45Z" fill="#9865b9"/><path d="M52 183V82h21v40h45v40h45v21Z" fill="#d5b8e9"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="216" y="60" font-size="21" fill="#d5b8e9">Working with</text><text x="216" y="98" font-size="29" fill="#f4edf9" font-weight="700">Python · Linux · Git</text><text x="216" y="130" font-size="20" fill="#f4edf9">Hardware troubleshooting</text><text x="216" y="185" font-size="20" fill="#d5b8e9">Familiar with</text><text x="216" y="218" font-size="25" fill="#f4edf9">Java · C · HTML/CSS</text></g>
+<path d="M742 36h182v188H742Z" fill="#37244d"/><path d="m788 164 30-30-30-30m33 60h54" fill="none" stroke="#d5b8e9" stroke-width="7"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#f4edf9"><text x="766" y="77" font-size="20">Learning</text><text x="840" y="197" font-size="30" font-weight="700">Go</text></g></svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-labelledby="title desc">
+<title id="title">OUTLY — collaboration</title><desc id="desc">An Android app for discovering and joining local activities. Team stack: Java, Android, Retrofit, Spring Boot, JDBC and MySQL. Diagram: Android client connects to Spring Boot, which accesses MySQL through JDBC.</desc>
+<rect width="960" height="240" fill="#21162e"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="36" y="51" font-size="32" font-weight="700" fill="#f4edf9">OUTLY</text><text x="176" y="51" font-size="20" fill="#d5b8e9">Collaboration</text><text x="36" y="87" font-size="21" fill="#f4edf9">Discover local activities. Join in.</text></g>
+<rect x="37" y="117" width="48" height="88" rx="8" fill="#d5b8e9"/><rect x="44" y="126" width="34" height="62" fill="#61417c"/><path d="m47 170 9-21 8 12 11-27" fill="none" stroke="#f4edf9" stroke-width="3"/>
+<path d="M107 163h122m-12-9 12 9-12 9M520 163h105m-12-9 12 9-12 9" fill="none" stroke="#9865b9" stroke-width="4"/>
+<rect x="254" y="119" width="242" height="88" fill="#37244d"/>
+<ellipse cx="690" cy="134" rx="39" ry="13" fill="#d5b8e9"/><path d="M651 134v51c0 18 78 18 78 0v-51c0 18-78 18-78 0Z" fill="#9865b9"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#f4edf9"><text x="107" y="139" font-size="18">Retrofit</text><text x="107" y="196" font-size="18">Android · Java</text><text x="278" y="156" font-size="25">Spring Boot</text><text x="278" y="185" font-size="18" fill="#d5b8e9">Java backend</text><text x="534" y="139" font-size="18">JDBC</text><text x="761" y="169" font-size="25">MySQL</text></g></svg>

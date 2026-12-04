@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title desc">
+<title id="title">Keresael — practical tools, room to explore</title>
+<desc id="desc">Original purple mountain landscape with a winding trail, a crescent moon and a small campsite. Keresael. Python, Linux and automation.</desc>
+<rect width="960" height="300" fill="#171122"/>
+<path d="M480 245 629 71 721 182 809 98 960 226V300H480Z" fill="#37244d"/>
+<path d="m629 71-35 88 35-20 27 16Z" fill="#b99cd5"/>
+<path d="m809 98-30 70 30-17 26 20Z" fill="#987bb5"/>
+<path d="M452 300 650 174 761 248 870 181 960 230V300Z" fill="#61417c"/>
+<path d="M570 300 749 246 960 267V300Z" fill="#9665b8"/>
+<path d="M686 300c-20-20 96-20 79-36-7-7-34-10-37-15" fill="none" stroke="#e9d7f4" stroke-width="6"/>
+<path d="M874 36a27 27 0 1 0 31 39 30 30 0 0 1-31-39Z" fill="#e9d7f4"/>
+<g fill="#251a34"><path d="m901 187-25 46h13l-21 34h66l-22-34h14Z"/><path d="m938 218-19 35h10l-17 27h52l-17-27h10Z"/></g>
+<path d="m577 266 23-37 25 37Z" fill="#d5b8e9"/><path d="m600 229 4 37h21Z" fill="#9865b9"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#f4edf9"><text x="48" y="170" font-size="68" font-weight="700" letter-spacing="-3">Keresael</text></g>
+</svg>
