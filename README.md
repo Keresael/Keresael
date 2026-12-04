@@ -2,7 +2,7 @@
 
 # Hi, I'm Keresael
 
-I mostly write Python and spend a lot of time with Linux and hardware. I'm learning Go, too. LLMs are a big part of what I work on: I like building tools around them and figuring out why the same model behaves differently in different harnesses.
+I'm a CS Undergraduate at [Unisa](https://web.unisa.it/). I mostly write Python and spend a lot of time with Linux and hardware. I'm learning Go, too. LLMs are a big part of what I work on: I like building tools around them and figuring out why the same model behaves differently in different harnesses.
 
 ## Currently building
 
